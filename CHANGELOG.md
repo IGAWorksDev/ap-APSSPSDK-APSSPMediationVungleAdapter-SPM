@@ -20,12 +20,20 @@
 
 ```swift
 .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationVungleAdapter-SPM.git",
-         exact: "7070800.0.0")
+         exact: "7080000.0.0")
 ```
 
 > `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
 
 ---
+
+## 7080000.0.0
+
+VungleAdsSDK `7.8.0` 대응
+어댑터 버전 `7.8.0.0`
+APSSPSDK `3.4.0` 이상
+
+2026-11-24
 
 ## 7070800.0.0
 
